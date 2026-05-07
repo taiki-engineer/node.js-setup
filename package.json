@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-tutorial-youtube",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "http": "^0.0.1-security"
+  }
+}
